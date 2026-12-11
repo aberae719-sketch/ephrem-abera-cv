@@ -1,0 +1,148 @@
+body{
+  text-align: center;
+}
+h1,h2,h3,h4,h5,h6{
+font-family: "Merriweather", serif;
+}
+span{
+ font-family: "Agrave Pro", cursive;
+ line-height: 1;
+ font-size: 1rem;
+ font-weight: 300;
+}
+p{
+ font-family: "Cormorant", serif;
+ font-size: 1rem;
+ font-weight: 300;
+ line-height: 2.5;
+}
+.headone{
+  font-weight: 900;
+  line-height: 1.5;
+  font-size: 3.5rem ;
+}
+.headtwo{
+  font-size:1.5rem ;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.headfive{
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+
+
+
+/*--navigation--*/
+#top{
+   background-color: #0d2535;
+    padding: 1% 15%;
+    color: #a78526;
+}
+.navbar{
+  background-color: #0d2535;
+}
+.navbar-brand{
+  color: #ffffff;
+}
+.navbar-brand:hover{
+  color: brown;
+}
+.nav-link{
+  color: #ffffff;
+}
+.nav-link:hover{
+  color: brown;
+}
+/*--hero section--*/
+#hero{
+    background-color: #0d2535; 
+    padding: 7% 15%;
+    color: #ffffff;
+}
+.hero-image{
+    width: 70%;
+    clip-path: ellipse();
+
+}
+.herobtnn{
+background-color: #2e6f40;
+color: #fafafa;
+border-color: #2e6f40;
+}
+.herobtnn:hover{
+  background-color: #8a5b;
+color: #000000;
+border-color: #8a5b;
+}
+.herobtn{
+  background-color: #0ea5e9;
+  color:#09090b;
+  border-color: #0ea5e9;
+}
+.herobtn:hover{
+  background-color: #0284c7;
+color: #ffffff;
+border-color:#0284c7;
+}
+ /*-- About Section --*/
+ #about{ 
+    background-color: #f0ece1;
+    padding: 7% 15%;
+    color: #000000;
+ }
+    .about-image{
+      width: 25%;
+      clip-path: circle();
+    }
+  /*-- Services / Features Section --*/
+  #services{
+    background-color: #0d2535; 
+    padding: 7% 15%;
+    color: #ffffff;
+  
+  }
+  .services-icon{
+    transform: scale(2); 
+    margin-top: 5%;
+    margin-bottom: 10%;
+    color: #c85a32;
+  }
+  .services-icon:hover{
+   color:pink ;
+  }
+  .featp{
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.5; 
+    margin-bottom: 5%;
+  }
+   /*-- Projects / Showcase Section --*/
+   #projects{
+    background-color: #f0ece1;
+    padding: 7% 15%;
+    color: #2b2b2b;
+   }
+   .card-img-top{
+    width: 50%;
+    clip-path: circle();
+    margin-bottom: 5%;
+   }
+    /*-- Contact Section --*/
+    #contact{
+    background-color: #0d2535; 
+    padding: 7% 15%;
+    color: #ffffff;
+    }
+    .contact-image{
+      width: 3%;
+
+    }
+     /*-- Footer --*/
+     #footer{
+     background-color: #f0ece1;
+     padding: 3% 15%;
+     color: #000000;
+     }

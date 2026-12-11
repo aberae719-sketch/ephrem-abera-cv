@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ephi's</title>
+  <!--google font-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+
+ <!--css links-->
+<link rel="stylesheet" href="stayle.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<!--script links-->
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<!--font awesome-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <section id="top">
+    <nav class="navbar md:navbar-expand">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Epham</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">HM</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li nav-item>
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+</section>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="hero"> 
+      <div class="grid grid-cols-1 lg:grid-cols-2"> 
+        <div>
+        <img class="hero-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTivvDX4kxpBKOPr_J92cUuKfN79_w3OsHhqounXqO6tA&s=10" alt="electrical diagram">
+        </div>
+        <div>
+      <h1 class="headone">I'M EPHREM ABERA</h1>
+      <p class="text-start">Delivering reliable low- to high-voltage power distribution, earthing protection, and precision machine assembly alongside custom, responsive websites. Combining practical electrical troubleshooting with modern front-end and full-stack development.</p>
+    
+         <a href="#projects" class="herobtnn btn-solid theme-primary">view work</a>
+         <a href="#contact" class="herobtn btn-solid theme-primary">get in touch</a>
+      
+      </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+      <section id="about" >
+     <div class="grid grid-cols-1 lg:grid-cols-2">
+        <div class="">
+        <img class="about-image" src="images/profile.jpg" alt="Ephrem Abera">
+        <h2 class="headtwo">Ephrem Abera — Electrical Engineer & Full-Stack Developer</h2>
+         </div>
+        <div class="pt-10">
+        <span>About Me</span>
+        <p class="text-start fg-primery">
+        <em>I graduated with a degree in Electrical Engineering from Jimma University (2023) and bring 2 years of hands-on field experience as a Senior Electrician. I deliver reliable low-, medium-, and high-voltage power distribution, earthing protection, and precision machine assembly alongside custom, responsive websites.
+        </em> 
+        </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Features Section -->
+    <section id="services"> 
+      <span class="">What I Do</span>
+      <h2 class="headtwo">Engineering & Web Services</h2>
+      <p class="featp">
+        Bridging hands-on electrical power systems with modern, responsive web development.
+      </p>
+        <div id="carouselStackedBottom" class="carousel slide">
+  <div class="carousel-inner rounded-5">
+    <div class="grid grid-cols-1 lg:grid-cols-3 carousel-item active">
+        <div>
+
+          <h5 class="headfive">LV, MV & HV Installations</h5>
+          <i class="services-icon fa-solid fa-plug"></i>
+          <p class="featp">
+          Standards-compliant power distribution setup, safe env't,cabling, and industrial facilities.
+          </p>
+        </div>
+        <div>
+          <h5 class="headfive">Distribution Boards & Panels</h5>
+          <i class="services-icon fa-solid fa-bolt"></i>
+          <p class="featp">
+            Custom panel assembly, load balancing, circuit breaker sizing, and neat busbar/control wiring.
+          </p>
+        </div>
+        <div>
+          <h5 class="headfive">Earthing & Lightning Protection</h5>
+          <i class="services-icon fa-regular fa-lightbulb"></i>
+          <p class="featp">
+            Complete grounding grid installation, surge protection, and commercial/industrial lighting systems.
+          </p>
+        </div> 
+    </div>
+    <div class=" grid grid-cols-1 lg:grid-cols-3 carousel-item">
+         <div>
+           <h5 class="headfive">Machine Assembly & Repair</h5>
+           <i class="services-icon fa-solid fa-solar-panel"></i>
+          <p class="featp">
+            Industrial machinery wiring, fault isolation, DC power supply testing, and battery cellpack diagnostics.
+          </p>
+        </div>
+        <div>
+            <h5 class="headfive">Responsive Web Development</h5>
+            <i class="services-icon fa-regular fa-web-awesome"></i>
+          <p class="featp">
+            Custom, mobile-first business and portfolio websites built with clean HTML5, CSS3, Bootstrap, and JavaScript.
+          </p>
+        </div>
+        <div>
+           <h5 class="headfive">Full-Stack Web Applications</h5>
+           <i class="services-icon fa-brands fa-html5"></i>
+          <p class="featp">
+            Interactive dashboards, contact/booking workflows, and dynamic web apps powered by React and Node.js.
+          </p>
+        </div>
+    </div>
+  </div>
+  <div>
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="prev">
+      <span class="carousel-icon-prev" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStackedBottom" data-bs-slide="next">
+      <span class="carousel-icon-next" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>    
+    </section>
+
+    <!-- Projects / Showcase Section -->
+   <section id="projects">
+  <div class="container">
+      <h2 class="headtwo">Featured Projects</h2>
+      <p class="text-center fg-primery">
+        Selected work across power distribution, industrial machine assembly, electronics diagnostics, and web development.
+      </p>
+      <div id="carouselStacked" class="carousel slide">
+  <div class="d-flex justify-content-between align-items-center">
+    <div>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="prev">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="next">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <div class=" carousel-inner rounded-5">
+    <div class="grid grid-cols-1 lg:grid-cols-2 carousel-item active">
+     <!-- Project 1: Electrical -->
+      <div class="">
+          <img src="images/db board.jpg" class="card-img-top" alt="3-Phase Distribution Board">
+            <h5 class="headfive">3-Phase Main Distribution Board</h5>
+            <p class="card-text text-center fg-primery">
+              Complete assembly, busbar routing, breaker sizing, and load balancing for a commercial-industrial facility.
+            </p>
+        </div>
+ <!-- Project 2: Electrical -->
+      <div class="">
+          <img src="images/ground.jpg" class="card-img-top" alt="Grounding and Lightning Protection">
+            <h5 class="headfive" >Grounding & Lightning Protection Grid</h5>
+            <p class="card-text text-center fg-primery">
+              Earth pit installation, copper bonding, surge arrestor integration, and earth resistance verification.
+            </p>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 carousel-item">
+      <!-- Project 3: Electrical -->
+      <div class="">
+          <img src="images/panel.jpg" class="card-img-top" alt="Industrial Machine Assembly">
+            <h5 class="headfive">Industrial Machine Control Panel</h5>
+            <p class="card-text text-center fg-primery">
+              Control cabinet wiring, motor starter configuration, sensor integration, and live commissioning tests.
+            </p>
+      </div>
+<!-- Project 4: Bench Diagnostics -->
+      <div class="">
+          <img src="images/dc power.jpg" class="card-img-top" alt="DC Power and Battery Diagnostics">
+            <h5 class="headfive">Battery Cellpack & Power Recovery</h5>
+            <p class="card-text text-center fg-primery">
+              Controlled DC bench power recovery for deeply discharged battery packs and multimeter pin-polarity diagnostics.
+            </p>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 carousel-item">
+     <!-- Project 5: Web Development -->
+      <div class="">
+          <img src="images/responsive.jpg" class="card-img-top" alt="Engineering Portfolio Website">
+            <h5 class="headfive ">Responsive Engineering Portfolio</h5>
+            <p class="card-text text-center fg-primery">
+              Custom single-page portfolio built with semantic HTML5, CSS3, and Bootstrap 5 featuring smooth section navigation.
+            </p>
+      </div>
+ <!-- Project 6: Full-Stack Web App -->
+      <div class="">
+          <img src="images/webapp.jpg" class="card-img-top" alt="Full-Stack Web Application">
+            <h5 class="headfive ">Service & Project Tracker Web App</h5>
+            <p class="card-text text-center fg-primery">
+              Interactive web application for managing client service requests, project logs, and equipment checklists.
+            </p>
+        </div> 
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+   
+
+    <!-- Contact Section -->
+    <section id="contact">
+  
+    <div>
+      <h2>Get in Touch</h2>
+      <p>
+        Available for electrical installation projects, distribution board assembly, field diagnostics, and custom web development.
+      </p>
+      <a href="ephis.html"> <button type="button" class="herobtn btn-solid theme-primary btn-lg">GET-IN</button></a>
+    </div>
+    <h4 class="mt-5">Connect Online</h4>
+        <div class="mx-5 my-5 px-5 py-5">  
+          <img class="contact-image" src="https://cdn-icons-png.flaticon.com/128/174/174857.png" alt="linkedin">
+          <a href="https://www.linkedin.com/">LinkedIn</a>
+          <img class="contact-image" src="https://cdn-icons-png.flaticon.com/128/174/174855.png" alt="instagram">
+          <a href="https://www.instagram.com/">instagram</a>
+          <img class="contact-image" src="https://cdn-icons-png.flaticon.com/128/4401/4401433.png" alt="telegram">
+          <a href="https://web.telegram.org/a/">Telegram</a>
+        </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+<section id="footer">
+<footer>
+  <div>
+    <p class="fg-primery">&copy; 2026 Ephrem Abera. All rights reserved.</p>
+    <a href="#top">Back to Top</a>
+  </div>
+</footer>
+</section>
+  </body>
+</html>
